@@ -8,7 +8,7 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 import os
 
 # replace with yo bot token from @botfather
-bot_token = '7106281117:AAHgphH8rAEYyhJZ-ZK0tLeBYmVxuVahRCM'
+bot_token = 'YOUR BOT TOKEN'
 bot = AsyncTeleBot(bot_token)
 
 user_data = {}
