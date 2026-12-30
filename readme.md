@@ -39,7 +39,6 @@ interested in asynchronous Python and Telegram bot development.
 
 Thank you for using this project!  
 Stay tuned for special releases and updates on:
-https://t.me/Froxintor 
-https://t.me/Froxintor 
+https://t.me/Froxintor
 
 > Please give credits if you share this tool!
